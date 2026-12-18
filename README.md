@@ -13,9 +13,8 @@
 [Overview](#-overview) · [Results](#-results) · [Visuals](#-visual-results) · [Reproduce](#-reproduce-the-experiments) · [Structure](#-repository-structure)
 
 </div>
----
 
-## Authors
+## ✒️ Authors
 
 - [@EmanGitHubUsername](https://github.com/EmanEmadFarghaly) — Eman Emad
 - [@MennaGitHubUsername](https://github.com/MTG19) — Menna Talla Gamal
