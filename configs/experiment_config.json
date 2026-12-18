@@ -1,0 +1,33 @@
+{
+  "project": "SignSight: Traffic Sign Recognition with Transfer Learning",
+  "dataset": "tanganke/gtsrb",
+  "num_classes": 43,
+  "balanced_samples_per_class": 186,
+  "total_samples": 7998,
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "random_seed": 42,
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "baseline_epochs": 10,
+  "baseline_learning_rate": 0.001,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "architectures": [
+    "ResNet50",
+    "DenseNet121",
+    "GoogLeNet"
+  ],
+  "fine_tuning": {
+    "max_epochs": 12,
+    "early_stopping_patience": 3,
+    "backbone_learning_rate": 0.0001,
+    "head_learning_rate": 0.001
+  }
+}
