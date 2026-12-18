@@ -181,9 +181,8 @@ SignSight-Traffic-Sign-Recognition/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── CITATION.cff
 ├── notebooks/
-│   └── SignSight_GTSRB_Experiments.ipynb
+│   └── SignSight_Traffic_Sign_Recognition.ipynb
 ├── configs/
 │   └── experiment_config.json
 ├── docs/
@@ -197,23 +196,12 @@ SignSight-Traffic-Sign-Recognition/
     └── .gitkeep
 ```
 
-The notebook is the primary implementation and source of experimental outputs. Separate `src/` modules are intentionally not included to avoid duplicating notebook code without a tested modular implementation.
-
-## ⚠️ Limitations
-
-- The experiment uses a balanced subset pooled from the clean source train and test splits; it is not a benchmark run on the untouched official test set.
-- Evaluation is performed on clean images; robustness to corrupted images, blur, weather, and domain shift remains untested.
-- Grad-CAM is qualitative and does not prove causal model reasoning or precise localization.
-- Runtime and throughput depend on hardware, drivers, batch size, and software versions.
-- The reported validation score is not a substitute for independent external evaluation.
-
 ## 👥 Authors & contributions
 
 - **Eman Emad :** Tasks 1–2 — dataset preparation, preprocessing, and baseline transfer-learning experiments.
 - **Menna Talla Gamal :** Tasks 3–4 — fine-tuning and Grad-CAM experiments (update if the team's official task allocation differs).
 - **Eman Emad & Menna Talla Gamal:** Tasks 5–6 — scientific discussion and paper preparation.
 
-> Add the third team member's name, ID, and actual contribution before publishing if the project team has three members.
 
 ## 📚 References
 
