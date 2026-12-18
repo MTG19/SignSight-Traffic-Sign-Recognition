@@ -209,8 +209,8 @@ The notebook is the primary implementation and source of experimental outputs. S
 
 ## 👥 Authors & contributions
 
-- **Eman Emad (20230619):** Tasks 1–2 — dataset preparation, preprocessing, and baseline transfer-learning experiments.
-- **Menna Talla Gamal (20230421):** Tasks 3–4 — fine-tuning and Grad-CAM experiments (update if the team's official task allocation differs).
+- **Eman Emad :** Tasks 1–2 — dataset preparation, preprocessing, and baseline transfer-learning experiments.
+- **Menna Talla Gamal :** Tasks 3–4 — fine-tuning and Grad-CAM experiments (update if the team's official task allocation differs).
 - **Eman Emad & Menna Talla Gamal:** Tasks 5–6 — scientific discussion and paper preparation.
 
 > Add the third team member's name, ID, and actual contribution before publishing if the project team has three members.
