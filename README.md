@@ -145,7 +145,7 @@ Partial fine-tuning reached a best validation Macro-F1 of **0.9800**; full fine-
 
 <p align="center"><img src="results/figures/fine_tuning_learning_curves.png" width="90%" alt="Fine-tuning learning curves"></p>
 <p align="center"><img src="results/figures/fine_tuned_confusion_matrix.png" width="90%" alt="Fine-tuned ResNet-50 confusion matrix"></p>
-<p align="center"><img src="results/figures/gradcam_comparison.png" width="90%" alt="Grad-CAM comparison"></p>
+
 
 ## ⚙️ Reproduce the experiments
 
